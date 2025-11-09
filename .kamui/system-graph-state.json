@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "projectPath": "/Users/shoji/Desktop/kamui_project",
+  "projectRootName": "kamui_project",
+  "graphRenderingMode": "normal",
+  "linkDisplayMode": "all",
+  "graphStats": {
+    "totalNodes": 4,
+    "folders": 3,
+    "files": 1,
+    "images": 0,
+    "videos": 0,
+    "audio": 0,
+    "code": 0,
+    "text": 1,
+    "html": 0,
+    "yaml": 0,
+    "json": 0,
+    "other": 0,
+    "totalLines": 0,
+    "maxLines": 0
+  },
+  "directoryTree": {
+    "name": "kamui_project",
+    "type": "directory",
+    "path": "kamui_project",
+    "children": [
+      {
+        "name": ".kamui",
+        "type": "directory",
+        "path": ".kamui",
+        "children": [],
+        "hasMore": true
+      },
+      {
+        "name": ".worktrees",
+        "type": "directory",
+        "path": ".worktrees",
+        "children": [],
+        "hasMore": true
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "path": "README.md"
+      }
+    ]
+  },
+  "graphData": {
+    "nodes": [
+      {
+        "id": "kamui_project",
+        "name": "kamui_project",
+        "path": "kamui_project",
+        "type": "directory",
+        "lines": 0,
+        "val": 14,
+        "color": "#4d515a",
+        "baseColor": "#4ec9b0",
+        "originalColor": "#4ec9b0",
+        "defaultGlow": 0.18,
+        "glowIntensity": 0.18,
+        "highlighted": false,
+        "parentPath": null,
+        "childFileCount": 1,
+        "x": -4.477283842902226,
+        "y": -0.8699321092215657,
+        "z": -3.456409664569549,
+        "vx": -0.0012126887427082675,
+        "vy": -0.0002531122209295005,
+        "vz": -0.0009764891114091181
+      },
+      {
+        "id": "kamui_project/.kamui",
+        "name": ".kamui",
+        "path": "kamui_project/.kamui",
+        "type": "directory",
+        "lines": 0,
+        "val": 14,
+        "color": "#4d515a",
+        "baseColor": "#4ec9b0",
+        "originalColor": "#4ec9b0",
+        "defaultGlow": 0.18,
+        "glowIntensity": 0.18,
+        "highlighted": false,
+        "parentPath": "kamui_project",
+        "childFileCount": 0,
+        "x": 22.432031049007424,
+        "y": 3.4712726304031136,
+        "z": -24.969383047200036,
+        "vx": -0.0013202555312028287,
+        "vy": -0.00023221473060373827,
+        "vz": -0.0010931217174280589
+      },
+      {
+        "id": "kamui_project/.worktrees",
+        "name": ".worktrees",
+        "path": "kamui_project/.worktrees",
+        "type": "directory",
+        "lines": 0,
+        "val": 14,
+        "color": "#4d515a",
+        "baseColor": "#4ec9b0",
+        "originalColor": "#4ec9b0",
+        "defaultGlow": 0.18,
+        "glowIntensity": 0.18,
+        "highlighted": false,
+        "parentPath": "kamui_project",
+        "childFileCount": 0,
+        "x": -3.342173690913703,
+        "y": -30.268377955771182,
+        "z": 14.955878056772644,
+        "vx": -0.001387796085512317,
+        "vy": -0.0002886705828986092,
+        "vz": -0.0009781232597804834
+      },
+      {
+        "id": "kamui_project/README.md",
+        "name": "README.md",
+        "path": "kamui_project/README.md",
+        "type": "file",
+        "lines": 0,
+        "val": 6,
+        "color": "#3498db",
+        "baseColor": "#3498db",
+        "originalColor": "#3498db",
+        "defaultGlow": 0.18,
+        "glowIntensity": 0.18,
+        "highlighted": false,
+        "parentPath": "kamui_project",
+        "childFileCount": 0,
+        "x": -14.617871370136626,
+        "y": 27.666030931025553,
+        "z": 13.465877803339929,
+        "vx": -0.0013771145857077905,
+        "vy": -0.00023250602965322478,
+        "vz": -0.0009891175683953003
+      }
+    ],
+    "links": [
+      {
+        "source": "kamui_project",
+        "target": "kamui_project/.kamui",
+        "type": "tree"
+      },
+      {
+        "source": "kamui_project",
+        "target": "kamui_project/.worktrees",
+        "type": "tree"
+      },
+      {
+        "source": "kamui_project",
+        "target": "kamui_project/README.md",
+        "type": "tree"
+      }
+    ]
+  },
+  "trackedFiles": [
+    ".kamui/model-versions-cache.json",
+    ".kamui/prompt/merge-prompt.txt",
+    "README.md"
+  ],
+  "uiState": {
+    "expandedDirs": [
+      "kamui_project",
+      "kamui_project/kamui_project",
+      "kamui_project/.kamui",
+      "kamui_project/kamui_project/.kamui",
+      "task-1762694702643-e47ae1",
+      "task-1762694706975-0c8906"
+    ],
+    "selectedPath": null
+  },
+  "directoryTreeMeta": {
+    "mode": "full",
+    "maxDepthApplied": 10,
+    "maxEntriesPerDirectory": 0,
+    "isPartial": false
+  },
+  "gitHistoryMeta": {
+    "mode": "full",
+    "isPartial": false,
+    "branchPulse": {
+      "generatedAt": 1762695653608,
+      "targets": [
+        "main",
+        "task/task-1762694702643-e47ae1",
+        "task/task-1762694706975-0c8906",
+        "master"
+      ],
+      "statsByBranch": {
+        "task/task-1762694706975-0c8906": {
+          "branch": "task/task-1762694706975-0c8906",
+          "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "baseRef": "main",
+          "baseHead": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "mergeBase": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "divergence": {
+            "aheadCount": 0,
+            "fileCount": 0
+          },
+          "baseline": {
+            "aheadCount": 0,
+            "behindCount": 0,
+            "fileCount": 0
+          },
+          "upstream": null
+        },
+        "task/task-1762694702643-e47ae1": {
+          "branch": "task/task-1762694702643-e47ae1",
+          "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "baseRef": "main",
+          "baseHead": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "mergeBase": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "divergence": {
+            "aheadCount": 0,
+            "fileCount": 0
+          },
+          "baseline": {
+            "aheadCount": 0,
+            "behindCount": 0,
+            "fileCount": 0
+          },
+          "upstream": null
+        },
+        "main": {
+          "branch": "main",
+          "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "baseRef": "main^",
+          "baseHead": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+          "mergeBase": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+          "divergence": {
+            "aheadCount": 1,
+            "fileCount": 1
+          },
+          "baseline": {
+            "aheadCount": 1,
+            "behindCount": 0,
+            "fileCount": 1
+          },
+          "upstream": null
+        }
+      }
+    }
+  },
+  "gitHistoryState": {
+    "selectedTimelineIndex": 1,
+    "activeCommitHash": null,
+    "entries": [
+      {
+        "type": "live",
+        "label": "現在のコードベース",
+        "files": [],
+        "branch": "main",
+        "targetCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
+        "worktreePath": "/Users/shoji/Desktop/kamui_project",
+        "timestamp": 1762695653839,
+        "lane": 0,
+        "branchLabel": "main",
+        "branchTags": [
+          "main"
+        ],
+        "isDefaultWorktree": true,
+        "branchColor": "#4f85e8",
+        "index": 0
+      },
+      {
+        "type": "unstaged",
+        "label": "未ステージ (2)",
+        "files": [
+          ".kamui/system-graph-state.json",
+          ".kamui/tasks-state.json"
+        ],
+        "branch": "main",
+        "targetCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
+        "worktreePath": "/Users/shoji/Desktop/kamui_project",
+        "timestamp": 1762695653839,
+        "sortOrder": 0,
+        "lane": 0,
+        "branchColor": "#4f85e8",
+        "index": 1
+      },
+      {
+        "type": "staged",
+        "label": "ステージ済み (1)",
+        "files": [
+          "kamui/model-versions-cache.json"
+        ],
+        "branch": "main",
+        "targetCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
+        "worktreePath": "/Users/shoji/Desktop/kamui_project",
+        "timestamp": 1762695653839,
+        "sortOrder": 1,
+        "lane": 0,
+        "branchColor": "#4f85e8",
+        "index": 2
+      },
+      {
+        "type": "anchor",
+        "label": "[作業中] CodexCLI1: AIコンペ: HTMLとCSSで小説閲覧用…",
+        "branch": "task/task-1762694702643-e47ae1",
+        "worktreePath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
+        "parentCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
+        "lane": 1,
+        "isMerged": false,
+        "mergeCommitHash": null,
+        "statusChildren": [],
+        "isDefaultWorktree": false,
+        "renderMode": "node",
+        "shouldHide": false,
+        "tagLabel": "task/task-1762694702643-e47ae1",
+        "taskId": "task-1762694702643-e47ae1",
+        "taskStatus": "working",
+        "taskStatusLabel": "作業中",
+        "taskName": "CodexCLI1: AIコンペ: HTMLとCSSで小説閲覧用の簡易アプリUIを作成し、複数モデルにカード一覧とモーダル表示案を提案させる",
+        "tooltip": "タスク: CodexCLI1: AIコンペ: HTMLとCSSで小説閲覧用の簡易アプリUIを作成し、複数モデルにカード一覧とモーダル表示案を提案させる\nステータス: 作業中\nID: task-1762694702643-e47ae1\nBranch: task/task-1762694702643-e47ae1\nWorktree: Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
+        "branchColor": "#e84f7f",
+        "index": 3
+      },
+      {
+        "type": "anchor",
+        "label": "[作業中] ClaudeCode1: AIコンペ: HTMLとCSSで小説閲…",
+        "branch": "task/task-1762694706975-0c8906",
+        "worktreePath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
+        "parentCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
+        "lane": 2,
+        "isMerged": false,
+        "mergeCommitHash": null,
+        "statusChildren": [],
+        "isDefaultWorktree": false,
+        "renderMode": "node",
+        "shouldHide": false,
+        "tagLabel": "task/task-1762694706975-0c8906",
+        "taskId": "task-1762694706975-0c8906",
+        "taskStatus": "working",
+        "taskStatusLabel": "作業中",
+        "taskName": "ClaudeCode1: AIコンペ: HTMLとCSSで小説閲覧用の簡易アプリUIを作成し、複数モデルにカード一覧とモーダル表示案を提案させる",
+        "tooltip": "タスク: ClaudeCode1: AIコンペ: HTMLとCSSで小説閲覧用の簡易アプリUIを作成し、複数モデルにカード一覧とモーダル表示案を提案させる\nステータス: 作業中\nID: task-1762694706975-0c8906\nBranch: task/task-1762694706975-0c8906\nWorktree: Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
+        "branchColor": "#4fe8b8",
+        "index": 4
+      },
+      {
+        "type": "commit",
+        "label": "Initial commit",
+        "commit": {
+          "hash": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "subject": "Initial commit",
+          "author": "ShojiJohn1008",
+          "timestamp": 1762694160,
+          "parents": [
+            "3d27ef95031d6e2d34cdd146f6eb544031792119"
+          ],
+          "parent": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+          "refs": "HEAD -> main, task/task-1762694706975-0c8906, task/task-1762694702643-e47ae1",
+          "branches": [
+            "HEAD -> main",
+            "task/task-1762694706975-0c8906",
+            "task/task-1762694702643-e47ae1",
+            "main"
+          ]
+        },
+        "commitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
+        "lane": 0,
+        "parentLinks": [
+          {
+            "hash": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+            "lane": 0
+          }
+        ],
+        "primaryBranchName": "main",
+        "branchColor": "#4f85e8",
+        "branchTags": [
+          "main"
+        ],
+        "worktrees": [
+          {
+            "path": "/Users/shoji/Desktop/kamui_project",
+            "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+            "branch": "main",
+            "isMerged": false,
+            "mergeCommitHash": null,
+            "status": {
+              "staged": [
+                {
+                  "path": "kamui/model-versions-cache.json",
+                  "originalPath": null,
+                  "status": "modified",
+                  "rawPath": "kamui/model-versions-cache.json",
+                  "timestamp": 1762695650094
+                }
+              ],
+              "unstaged": [],
+              "untracked": [
+                {
+                  "path": ".kamui/system-graph-state.json",
+                  "stat
