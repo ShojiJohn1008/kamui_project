@@ -393,4 +393,133 @@
               "untracked": [
                 {
                   "path": ".kamui/system-graph-state.json",
-                  "stat
+                  "status": "untracked",
+                  "rawPath": ".kamui/system-graph-state.json",
+                  "timestamp": 1762695650094
+                },
+                {
+                  "path": ".kamui/tasks-state.json",
+                  "status": "untracked",
+                  "rawPath": ".kamui/tasks-state.json",
+                  "timestamp": 1762695650094
+                },
+                {
+                  "path": ".worktrees/task-1762694702643-e47ae1/",
+                  "status": "untracked",
+                  "rawPath": ".worktrees/task-1762694702643-e47ae1/",
+                  "timestamp": 1762695650094
+                },
+                {
+                  "path": ".worktrees/task-1762694706975-0c8906/",
+                  "status": "untracked",
+                  "rawPath": ".worktrees/task-1762694706975-0c8906/",
+                  "timestamp": 1762695650094
+                }
+              ],
+              "capturedAt": 1762695650094
+            },
+            "normalizedPath": "/Users/shoji/Desktop/kamui_project",
+            "lane": 0
+          },
+          {
+            "path": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
+            "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+            "branch": "task/task-1762694702643-e47ae1",
+            "isMerged": false,
+            "mergeCommitHash": null,
+            "status": {
+              "staged": [],
+              "unstaged": [],
+              "untracked": [],
+              "capturedAt": 1762695650090
+            },
+            "normalizedPath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
+            "lane": 1
+          },
+          {
+            "path": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
+            "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+            "branch": "task/task-1762694706975-0c8906",
+            "isMerged": false,
+            "mergeCommitHash": null,
+            "status": {
+              "staged": [],
+              "unstaged": [],
+              "untracked": [],
+              "capturedAt": 1762695650290
+            },
+            "normalizedPath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
+            "lane": 2
+          }
+        ],
+        "index": 5
+      },
+      {
+        "type": "commit",
+        "label": "Initial commit",
+        "commit": {
+          "hash": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+          "subject": "Initial commit",
+          "author": "ShojiJohn1008",
+          "timestamp": 1762693938,
+          "parents": [
+            "c97edb385d29d7c509489b67ffd00cc0ea367066"
+          ],
+          "parent": "c97edb385d29d7c509489b67ffd00cc0ea367066",
+          "refs": "",
+          "branches": [
+            "task/task-1762694702643-e47ae1",
+            "main",
+            "task/task-1762694706975-0c8906"
+          ]
+        },
+        "commitHash": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+        "lane": 0,
+        "parentLinks": [
+          {
+            "hash": "c97edb385d29d7c509489b67ffd00cc0ea367066",
+            "lane": 0
+          }
+        ],
+        "primaryBranchName": "main",
+        "branchColor": "#4f85e8",
+        "branchTags": [],
+        "index": 6
+      },
+      {
+        "type": "commit",
+        "label": "Initial commit",
+        "commit": {
+          "hash": "c97edb385d29d7c509489b67ffd00cc0ea367066",
+          "subject": "Initial commit",
+          "author": "ShojiJohn1008",
+          "timestamp": 1762693759,
+          "parents": [],
+          "parent": null,
+          "refs": "",
+          "branches": [
+            "task/task-1762694702643-e47ae1",
+            "main",
+            "task/task-1762694706975-0c8906"
+          ]
+        },
+        "commitHash": "c97edb385d29d7c509489b67ffd00cc0ea367066",
+        "lane": 0,
+        "parentLinks": [],
+        "primaryBranchName": "main",
+        "branchColor": "#4f85e8",
+        "branchTags": [],
+        "index": 7
+      },
+      {
+        "type": "empty",
+        "label": "初期状態 (初回コミット以前)",
+        "files": [],
+        "marker": "pre-history",
+        "index": 8
+      }
+    ]
+  },
+  "projectRoot": "/Users/shoji/Desktop/kamui_project",
+  "savedAt": 1762695696349
+}
