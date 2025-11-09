@@ -63,12 +63,12 @@
         "highlighted": false,
         "parentPath": null,
         "childFileCount": 1,
-        "x": 2.758461881115507,
-        "y": -2.9535749623799794,
-        "z": -4.988335852888263,
-        "vx": 0.04895492628446335,
-        "vy": -0.05666138669021209,
-        "vz": -0.0903208972393039
+        "x": 2.8312838567065763,
+        "y": -2.5210317017074813,
+        "z": -4.975966237458154,
+        "vx": 0.04307581754626627,
+        "vy": -0.04161495774354476,
+        "vz": -0.0768679213659514
       },
       {
         "id": "kamui_project/.kamui",
@@ -85,12 +85,12 @@
         "highlighted": false,
         "parentPath": "kamui_project",
         "childFileCount": 0,
-        "x": -1.1682463562143524,
-        "y": -26.868902606080134,
-        "z": 19.926320183216113,
-        "vx": 0.05713156567355417,
-        "vy": -0.06317479752838498,
-        "vz": -0.09604118914577993
+        "x": 0.9999292551812838,
+        "y": -27.581480828308127,
+        "z": 19.029096860733684,
+        "vx": 0.05012031666860828,
+        "vy": -0.04619040899207514,
+        "vz": -0.08177145364251848
       },
       {
         "id": "kamui_project/.worktrees",
@@ -107,12 +107,12 @@
         "highlighted": false,
         "parentPath": "kamui_project",
         "childFileCount": 0,
-        "x": -27.510910784194127,
-        "y": 8.19180806957456,
-        "z": -17.655943128925205,
-        "vx": 0.050824927149139436,
-        "vy": -0.05729319922947933,
-        "vz": -0.09927747573201252
+        "x": -28.248234156167833,
+        "y": 6.768474147712819,
+        "z": -17.18466291037171,
+        "vx": 0.044828823415457,
+        "vy": -0.04125750961126409,
+        "vz": -0.084609627864526
       },
       {
         "id": "kamui_project/README.md",
@@ -129,12 +129,12 @@
         "highlighted": false,
         "parentPath": "kamui_project",
         "childFileCount": 0,
-        "x": 26.130683942078896,
-        "y": 21.4003054341871,
-        "z": 2.335404086145523,
-        "vx": 0.05307726367876071,
-        "vy": -0.05323468125037888,
-        "vz": -0.0969151503347384
+        "x": 24.6015274748366,
+        "y": 23.166613088133992,
+        "z": 2.8057230310530197,
+        "vx": 0.046481472926295224,
+        "vy": -0.038362417821911035,
+        "vz": -0.08256025317016456
       }
     ],
     "links": [
@@ -184,70 +184,9 @@
     "isPartial": false
   },
   "gitHistoryMeta": {
-    "mode": "full",
-    "isPartial": false,
-    "branchPulse": {
-      "generatedAt": 1762700067105,
-      "targets": [
-        "main",
-        "task/task-1762694702643-e47ae1",
-        "task/task-1762694706975-0c8906",
-        "master"
-      ],
-      "statsByBranch": {
-        "task/task-1762694706975-0c8906": {
-          "branch": "task/task-1762694706975-0c8906",
-          "head": "c355c05c039b9306f28375b72057761e8198cf7b",
-          "baseRef": "main",
-          "baseHead": "f2372cad2435ea45e393cdc04088be49bca1f88c",
-          "mergeBase": "c355c05c039b9306f28375b72057761e8198cf7b",
-          "divergence": {
-            "aheadCount": 0,
-            "fileCount": 0
-          },
-          "baseline": {
-            "aheadCount": 0,
-            "behindCount": 5,
-            "fileCount": 5
-          },
-          "upstream": null
-        },
-        "task/task-1762694702643-e47ae1": {
-          "branch": "task/task-1762694702643-e47ae1",
-          "head": "c355c05c039b9306f28375b72057761e8198cf7b",
-          "baseRef": "main",
-          "baseHead": "f2372cad2435ea45e393cdc04088be49bca1f88c",
-          "mergeBase": "c355c05c039b9306f28375b72057761e8198cf7b",
-          "divergence": {
-            "aheadCount": 0,
-            "fileCount": 0
-          },
-          "baseline": {
-            "aheadCount": 0,
-            "behindCount": 5,
-            "fileCount": 5
-          },
-          "upstream": null
-        },
-        "main": {
-          "branch": "main",
-          "head": "f2372cad2435ea45e393cdc04088be49bca1f88c",
-          "baseRef": "main^",
-          "baseHead": "ea68807da4be6a53daf8e987d2998637d2c11d3e",
-          "mergeBase": "ea68807da4be6a53daf8e987d2998637d2c11d3e",
-          "divergence": {
-            "aheadCount": 1,
-            "fileCount": 1
-          },
-          "baseline": {
-            "aheadCount": 1,
-            "behindCount": 0,
-            "fileCount": 1
-          },
-          "upstream": null
-        }
-      }
-    }
+    "mode": "summary",
+    "isPartial": true,
+    "heavyComputationSkipped": true
   },
   "gitHistoryState": {
     "selectedTimelineIndex": 1,
@@ -258,9 +197,9 @@
         "label": "現在のコードベース",
         "files": [],
         "branch": "main",
-        "targetCommitHash": "f2372cad2435ea45e393cdc04088be49bca1f88c",
+        "targetCommitHash": "bd3e5539f37627596305636b4c7e6cb8631b6d2a",
         "worktreePath": "/Users/shoji/Desktop/kamui_project",
-        "timestamp": 1762700069123,
+        "timestamp": 1762700331241,
         "lane": 0,
         "branchLabel": "main",
         "branchTags": [
@@ -271,33 +210,60 @@
         "index": 0
       },
       {
-        "type": "unstaged",
-        "label": "未ステージ (1)",
-        "files": [
-          ".kamui/system-graph-state.json"
-        ],
-        "branch": "main",
-        "targetCommitHash": "f2372cad2435ea45e393cdc04088be49bca1f88c",
-        "worktreePath": "/Users/shoji/Desktop/kamui_project",
-        "timestamp": 1762700069123,
-        "sortOrder": 0,
-        "lane": 0,
-        "branchColor": "#4f85e8",
-        "index": 1
-      },
-      {
         "type": "staged",
         "label": "ステージ済み (1)",
         "files": [
           "kamui/model-versions-cache.json"
         ],
         "branch": "main",
-        "targetCommitHash": "f2372cad2435ea45e393cdc04088be49bca1f88c",
+        "targetCommitHash": "bd3e5539f37627596305636b4c7e6cb8631b6d2a",
         "worktreePath": "/Users/shoji/Desktop/kamui_project",
-        "timestamp": 1762700069123,
+        "timestamp": 1762700331241,
         "sortOrder": 1,
         "lane": 0,
         "branchColor": "#4f85e8",
+        "index": 1
+      },
+      {
+        "type": "commit",
+        "label": "fix: remove broken cache and update worktree",
+        "commit": {
+          "hash": "bd3e5539f37627596305636b4c7e6cb8631b6d2a",
+          "subject": "fix: remove broken cache and update worktree",
+          "author": "ShojiJohn1008",
+          "timestamp": 1762700312,
+          "parents": [
+            "f2372cad2435ea45e393cdc04088be49bca1f88c"
+          ],
+          "parent": "f2372cad2435ea45e393cdc04088be49bca1f88c",
+          "refs": "HEAD -> main",
+          "branches": [
+            "HEAD -> main",
+            "main"
+          ]
+        },
+        "commitHash": "bd3e5539f37627596305636b4c7e6cb8631b6d2a",
+        "lane": 0,
+        "parentLinks": [
+          {
+            "hash": "f2372cad2435ea45e393cdc04088be49bca1f88c",
+            "lane": 0
+          }
+        ],
+        "primaryBranchName": "main",
+        "branchColor": "#4f85e8",
+        "branchTags": [
+          "main"
+        ],
+        "worktrees": [
+          {
+            "path": "/Users/shoji/Desktop/kamui_project",
+            "head": "bd3e5539f37627596305636b4c7e6cb8631b6d2a",
+            "branch": "main",
+            "normalizedPath": "/Users/shoji/Desktop/kamui_project",
+            "lane": 0
+          }
+        ],
         "index": 2
       },
       {
@@ -312,11 +278,8 @@
             "ea68807da4be6a53daf8e987d2998637d2c11d3e"
           ],
           "parent": "ea68807da4be6a53daf8e987d2998637d2c11d3e",
-          "refs": "HEAD -> main",
-          "branches": [
-            "HEAD -> main",
-            "main"
-          ]
+          "refs": "",
+          "branches": []
         },
         "commitHash": "f2372cad2435ea45e393cdc04088be49bca1f88c",
         "lane": 0,
@@ -326,51 +289,8 @@
             "lane": 0
           }
         ],
-        "primaryBranchName": "main",
         "branchColor": "#4f85e8",
-        "branchTags": [
-          "main"
-        ],
-        "worktrees": [
-          {
-            "path": "/Users/shoji/Desktop/kamui_project",
-            "head": "f2372cad2435ea45e393cdc04088be49bca1f88c",
-            "branch": "main",
-            "isMerged": false,
-            "mergeCommitHash": null,
-            "status": {
-              "staged": [
-                {
-                  "path": "kamui/model-versions-cache.json",
-                  "originalPath": null,
-                  "status": "deleted",
-                  "rawPath": "kamui/model-versions-cache.json",
-                  "timestamp": 1762700064488
-                }
-              ],
-              "unstaged": [
-                {
-                  "path": ".kamui/system-graph-state.json",
-                  "originalPath": null,
-                  "status": "modified",
-                  "rawPath": ".kamui/system-graph-state.json",
-                  "timestamp": 1762700064488
-                },
-                {
-                  "path": ".worktrees/task-1762694706975-0c8906",
-                  "originalPath": null,
-                  "status": "modified",
-                  "rawPath": ".worktrees/task-1762694706975-0c8906",
-                  "timestamp": 1762700064488
-                }
-              ],
-              "untracked": [],
-              "capturedAt": 1762700064488
-            },
-            "normalizedPath": "/Users/shoji/Desktop/kamui_project",
-            "lane": 0
-          }
-        ],
+        "branchTags": [],
         "index": 3
       },
       {
@@ -386,9 +306,7 @@
           ],
           "parent": "91c8c89593adb1ea7248860eb346a4e407a976f6",
           "refs": "",
-          "branches": [
-            "main"
-          ]
+          "branches": []
         },
         "commitHash": "ea68807da4be6a53daf8e987d2998637d2c11d3e",
         "lane": 0,
@@ -398,7 +316,6 @@
             "lane": 0
           }
         ],
-        "primaryBranchName": "main",
         "branchColor": "#4f85e8",
         "branchTags": [],
         "index": 4
@@ -416,9 +333,7 @@
           ],
           "parent": "57b5f525761b437b1b3bd0bff81cd806686b6c85",
           "refs": "",
-          "branches": [
-            "main"
-          ]
+          "branches": []
         },
         "commitHash": "91c8c89593adb1ea7248860eb346a4e407a976f6",
         "lane": 0,
@@ -428,7 +343,6 @@
             "lane": 0
           }
         ],
-        "primaryBranchName": "main",
         "branchColor": "#4f85e8",
         "branchTags": [],
         "index": 5
@@ -446,9 +360,7 @@
           ],
           "parent": "3db8c8175b1aaaa1ed6ebeb75e37d99b4365c128",
           "refs": "",
-          "branches": [
-            "main"
-          ]
+          "branches": []
         },
         "commitHash": "57b5f525761b437b1b3bd0bff81cd806686b6c85",
         "lane": 0,
@@ -458,7 +370,6 @@
             "lane": 0
           }
         ],
-        "primaryBranchName": "main",
         "branchColor": "#4f85e8",
         "branchTags": [],
         "index": 6
@@ -476,9 +387,7 @@
           ],
           "parent": "c355c05c039b9306f28375b72057761e8198cf7b",
           "refs": "",
-          "branches": [
-            "main"
-          ]
+          "branches": []
         },
         "commitHash": "3db8c8175b1aaaa1ed6ebeb75e37d99b4365c128",
         "lane": 0,
@@ -488,25 +397,55 @@
             "lane": 0
           }
         ],
-        "primaryBranchName": "main",
         "branchColor": "#4f85e8",
         "branchTags": [],
         "index": 7
       },
       {
-        "type": "unstaged",
-        "label": "未ステージ [task/task-1762694706975-0c8906] (2)",
-        "files": [
-          "index.html",
-          "styles.css"
+        "type": "commit",
+        "label": "Initial commit",
+        "commit": {
+          "hash": "c355c05c039b9306f28375b72057761e8198cf7b",
+          "subject": "Initial commit",
+          "author": "ShojiJohn1008",
+          "timestamp": 1762694160,
+          "parents": [
+            "3d27ef95031d6e2d34cdd146f6eb544031792119"
+          ],
+          "parent": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+          "refs": "task/task-1762694706975-0c8906, task/task-1762694702643-e47ae1",
+          "branches": [
+            "task/task-1762694706975-0c8906",
+            "task/task-1762694702643-e47ae1"
+          ]
+        },
+        "commitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
+        "lane": 1,
+        "parentLinks": [
+          {
+            "hash": "3d27ef95031d6e2d34cdd146f6eb544031792119",
+            "lane": 0
+          }
         ],
-        "branch": "task/task-1762694706975-0c8906",
-        "targetCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
-        "worktreePath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
-        "timestamp": 1762700064542,
-        "sortOrder": 0,
-        "lane": 2,
+        "primaryBranchName": "task/task-1762694706975-0c8906",
         "branchColor": "#e84f7f",
+        "branchTags": [],
+        "worktrees": [
+          {
+            "path": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
+            "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+            "branch": "task/task-1762694702643-e47ae1",
+            "normalizedPath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
+            "lane": 2
+          },
+          {
+            "path": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
+            "head": "c355c05c039b9306f28375b72057761e8198cf7b",
+            "branch": "task/task-1762694706975-0c8906",
+            "normalizedPath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
+            "lane": 1
+          }
+        ],
         "index": 8
       },
       {
@@ -515,7 +454,7 @@
         "branch": "task/task-1762694702643-e47ae1",
         "worktreePath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
         "parentCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
-        "lane": 1,
+        "lane": 2,
         "isMerged": false,
         "mergeCommitHash": null,
         "statusChildren": [],
@@ -537,27 +476,10 @@
         "branch": "task/task-1762694706975-0c8906",
         "worktreePath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
         "parentCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
-        "lane": 2,
+        "lane": 1,
         "isMerged": false,
         "mergeCommitHash": null,
-        "statusChildren": [
-          {
-            "type": "unstaged",
-            "label": "未ステージ [task/task-1762694706975-0c8906] (2)",
-            "files": [
-              "index.html",
-              "styles.css"
-            ],
-            "branch": "task/task-1762694706975-0c8906",
-            "targetCommitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
-            "worktreePath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
-            "timestamp": 1762700064542,
-            "sortOrder": 0,
-            "lane": 2,
-            "branchColor": "#e84f7f",
-            "index": 8
-          }
-        ],
+        "statusChildren": [],
         "isDefaultWorktree": false,
         "renderMode": "node",
         "shouldHide": false,
@@ -574,83 +496,6 @@
         "type": "commit",
         "label": "Initial commit",
         "commit": {
-          "hash": "c355c05c039b9306f28375b72057761e8198cf7b",
-          "subject": "Initial commit",
-          "author": "ShojiJohn1008",
-          "timestamp": 1762694160,
-          "parents": [
-            "3d27ef95031d6e2d34cdd146f6eb544031792119"
-          ],
-          "parent": "3d27ef95031d6e2d34cdd146f6eb544031792119",
-          "refs": "task/task-1762694706975-0c8906, task/task-1762694702643-e47ae1",
-          "branches": [
-            "task/task-1762694706975-0c8906",
-            "task/task-1762694702643-e47ae1",
-            "main"
-          ]
-        },
-        "commitHash": "c355c05c039b9306f28375b72057761e8198cf7b",
-        "lane": 0,
-        "parentLinks": [
-          {
-            "hash": "3d27ef95031d6e2d34cdd146f6eb544031792119",
-            "lane": 0
-          }
-        ],
-        "primaryBranchName": "main",
-        "branchColor": "#4f85e8",
-        "branchTags": [],
-        "worktrees": [
-          {
-            "path": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
-            "head": "c355c05c039b9306f28375b72057761e8198cf7b",
-            "branch": "task/task-1762694702643-e47ae1",
-            "isMerged": false,
-            "mergeCommitHash": null,
-            "status": {
-              "staged": [],
-              "unstaged": [],
-              "untracked": [],
-              "capturedAt": 1762700064393
-            },
-            "normalizedPath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694702643-e47ae1",
-            "lane": 1
-          },
-          {
-            "path": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
-            "head": "c355c05c039b9306f28375b72057761e8198cf7b",
-            "branch": "task/task-1762694706975-0c8906",
-            "isMerged": false,
-            "mergeCommitHash": null,
-            "status": {
-              "staged": [],
-              "unstaged": [],
-              "untracked": [
-                {
-                  "path": "index.html",
-                  "status": "untracked",
-                  "rawPath": "index.html",
-                  "timestamp": 1762700064542
-                },
-                {
-                  "path": "styles.css",
-                  "status": "untracked",
-                  "rawPath": "styles.css",
-                  "timestamp": 1762700064542
-                }
-              ],
-              "capturedAt": 1762700064542
-            },
-            "normalizedPath": "/Users/shoji/Desktop/kamui_project/.worktrees/task-1762694706975-0c8906",
-            "lane": 2
-          }
-        ],
-        "index": 11
-      },
-      {
-        "type": "commit",
-        "label": "Initial commit",
-        "commit": {
           "hash": "3d27ef95031d6e2d34cdd146f6eb544031792119",
           "subject": "Initial commit",
           "author": "ShojiJohn1008",
@@ -660,11 +505,7 @@
           ],
           "parent": "c97edb385d29d7c509489b67ffd00cc0ea367066",
           "refs": "",
-          "branches": [
-            "task/task-1762694702643-e47ae1",
-            "main",
-            "task/task-1762694706975-0c8906"
-          ]
+          "branches": []
         },
         "commitHash": "3d27ef95031d6e2d34cdd146f6eb544031792119",
         "lane": 0,
@@ -674,10 +515,9 @@
             "lane": 0
           }
         ],
-        "primaryBranchName": "main",
         "branchColor": "#4f85e8",
         "branchTags": [],
-        "index": 12
+        "index": 11
       },
       {
         "type": "commit",
@@ -690,29 +530,24 @@
           "parents": [],
           "parent": null,
           "refs": "",
-          "branches": [
-            "task/task-1762694702643-e47ae1",
-            "main",
-            "task/task-1762694706975-0c8906"
-          ]
+          "branches": []
         },
         "commitHash": "c97edb385d29d7c509489b67ffd00cc0ea367066",
         "lane": 0,
         "parentLinks": [],
-        "primaryBranchName": "main",
         "branchColor": "#4f85e8",
         "branchTags": [],
-        "index": 13
+        "index": 12
       },
       {
         "type": "empty",
         "label": "初期状態 (初回コミット以前)",
         "files": [],
         "marker": "pre-history",
-        "index": 14
+        "index": 13
       }
     ]
   },
   "projectRoot": "/Users/shoji/Desktop/kamui_project",
-  "savedAt": 1762700070930
+  "savedAt": 1762700334340
 }
